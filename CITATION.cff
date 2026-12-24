@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "Please cite the associated preprint and identify this reproduction version."
+type: software
+title: "Replication materials for Outcome Noise and Behavioral Agreement in Synthetic Query-Selection Program Search"
+authors:
+  - family-names: Wang
+    given-names: Jianyu
+    orcid: "https://orcid.org/0009-0008-5605-3917"
+    affiliation: "JY Future Tech"
+version: "1.0"
+repository-code: "https://github.com/jeremyjianyu-lgtm/query-selection-noise"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Outcome Noise and Behavioral Agreement in Synthetic Query-Selection Program Search"
+  authors:
+    - family-names: Wang
+      given-names: Jianyu
+      affiliation: "JY Future Tech"
+      orcid: "https://orcid.org/0009-0008-5605-3917"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25591706"
+  url: "https://zenodo.org/records/25591706"
+  notes: "Preprint, JY-RH-002"
+keywords:
+  - model selection
+  - synthetic experiments
+  - behavioral agreement
+  - query selection

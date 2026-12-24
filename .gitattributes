@@ -1,0 +1,4 @@
+* text=auto eol=lf
+data/*.csv -text
+reference/*.csv -text
+protocol.md -text
